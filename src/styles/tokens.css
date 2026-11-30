@@ -1,0 +1,66 @@
+/* Varodatic design tokens: a graphite night canvas (cool blue-black),
+   an amber → ember-orange gradient, a teal "on air" accent, crisp 10–16px
+   corners and rectangular buttons. Red Hat Display (display) over Red Hat Text (body). */
+:root {
+  --bg: #0b0d12;
+  --bg-2: #10131a;
+  --bg-3: #161a23;
+  --panel: #131720;
+  --panel-2: #181d28;
+  --well: #1d2330;
+  --surface: #131720;
+  --surface-2: #1d2330;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text: #f5f2ea;
+  --text-2: #c9c5bb;
+  --muted: #a19d93;
+  --link: #ffc35a;
+
+  --c1: #f5a524;        /* amber */
+  --c1-rgb: 245, 165, 36;
+  --c1-deep: #ffcf73;   /* light amber for text on dark */
+  --c2: #ff6a2b;        /* ember orange */
+  --c2-rgb: 255, 106, 43;
+  --c2-ink: #ff9a6b;    /* orange readable as small text on dark */
+  --c3: #37d3c1;        /* teal "on air" accent */
+  --c3-rgb: 55, 211, 193;
+  --c3-soft: #8ff0e4;
+  --ink: #17110a;       /* dark text on amber fills */
+  --night: #07080c;
+  --night-2: #0e1118;
+  --wa: #25d366;
+  --wa-hover: #3ee07b;
+  --wa-ink: #5fe598;
+  --danger: #ff7b72;
+  --warn: #ffcf73;
+
+  --grad: linear-gradient(115deg, #ffc23d 0%, #f5a524 40%, #ff6a2b 100%);
+  --grad-warm: linear-gradient(135deg, #ff8a3d, #ff5a26);
+  --grad-text: linear-gradient(95deg, #ffd36b 0%, #f5a524 45%, #ff6a2b 100%);
+  --grad-soft: linear-gradient(180deg, #131720 0%, #0b0d12 100%);
+  --shadow: 0 24px 48px -28px rgba(0, 0, 0, 0.8);
+  --glow: 0 14px 30px -14px rgba(245, 165, 36, 0.55);
+  --lift: 0 30px 56px -30px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(245, 165, 36, 0.35);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 6px;
+  --r-sm: 8px;
+  --r: 12px;
+  --r-lg: 16px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.6s;
+  --dur-fast: 0.2s;
+
+  color-scheme: dark;
+}
